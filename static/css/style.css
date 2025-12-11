@@ -1,0 +1,385 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    /* font solicitada: Roboto*/
+}
+
+/* Estilos globales de colores según mockup */
+:root {
+    --fondo-navbar: #f4f4f4;
+    --bordes-tarjetas: #cdcccd;
+    --botones-acentos: #fe9901;
+    --texto-negro: #000;
+    --fondo-de-comidas: #c67f07;
+    --verde-suave: #94C37B;
+    --verde-pastel-claro: #B6D8A8;
+    --verde-hoja: #68A84E;
+    --verde-bosque-oscuro: #274E11;
+    --verde-oliva-suave: #799E65;
+    --verde-oliva-oscuro: #2B5C17;
+    --verde-brillante: #009E13;
+    --verde-pastel-medio: #92C47B;
+    --texto-blanco: #fff;
+}
+
+/* Estilos navegador */
+.navbar {
+    background-color: var(--verde-oliva-suave);
+
+}
+
+.nav-contenedor {
+    height: 70px;
+    width: 95%;
+    margin: 0 auto;
+    display: flex;  
+    justify-content: space-between;
+    align-items: center;
+}
+.logo-link img {
+    transition: transform 0.3s ease;
+}
+
+.logo-link:hover img {
+    transform: scale(1.08);
+}
+
+.top-container {
+
+    background-color: var(--bordes-tarjetas);
+    /* color de fondo */
+    /* Flexbox */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+}
+.top-container p {
+    display: inline-block;
+    animation: moverDerechaIzquierda 3s ease-out forwards;
+    position: relative;
+}
+
+@keyframes moverDerechaIzquierda {
+    from {
+        transform: translateX(200px); /* empieza a la derecha */
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);     /* llega al centro */
+        opacity: 1;
+    }
+}
+
+
+
+
+a {
+
+    text-decoration: none;
+    color: inherit; /* conserva el color actual */
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.titulo-hover {
+    transition: transform 0.4s ease;
+}
+
+.titulo-hover:hover {
+    transform: translateX(10px);
+}
+
+.titulo-movil {
+    display: inline-block;
+    animation: subir 1s ease-in-out forwards;
+}
+
+@keyframes subir {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.nav-logo {
+    /* Flexbox */
+    display: flex;
+    align-items: center
+}
+
+.nav-logo img {
+    /* Espacio exterior derecha */
+    margin-right: 15px;
+}
+.bi-search {
+    margin-left: 10px;
+}
+
+.form-btn {
+    /* alineación del correo y el boton del formulario */
+    display: flex;
+    align-items:center;
+}
+
+
+.form-busqueda input {
+    /* Espacio interior (todos los ejes) */
+    padding: 10px;
+    /* Largo de la caja de búsqueda */
+    width: 200px;
+    border: 1px solid var(--bordes-tarjetas);
+
+}
+.form-busqueda{
+    display: flex;
+}
+
+.btn-iniciar-sesion {
+    /* Color de fondo para el botón */
+    background-color: var(--botones-acentos);
+    /* Sin borde para el botón */
+    border: none;
+    /* Espacio interior (eje y x) */
+    padding: 10px 20px;
+}
+
+/*estilo img carrito*/
+#carrito {
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+/* carrousel */
+#carouselExampleAutoplaying {
+    max-width: 78%; /* ajusta a tu gusto */
+    margin: 10px auto;
+}
+.carousel p {
+    font-size: 12px;
+}
+/* estilo contenedor principal */
+.conteiner {
+    /* Margen  */
+    margin: 20px;
+}
+
+.card-food {
+
+    border: 1px solid var(--bordes-tarjetas);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.card {
+    margin-bottom: 10px;
+}
+.card-food-img img {
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+}
+
+/* estilos contenedor inferior */
+.conteiner-footer {
+    width: 80%;
+    gap: 20px;
+    margin: 10px auto;
+    /* para que quede alineado con nav */
+
+    display: flex
+}
+
+/* sección izquierda */
+.section1 {
+    border: 1px solid var(--bordes-tarjetas);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    flex: 3;
+}
+.section1-text {
+    text-align: center;
+    padding: 20px;
+
+}
+.section1-img {
+    display: flex;
+    justify-content: center; /* centra horizontal */
+    align-items: center;     /* centra vertical (si hace falta) */
+}
+
+/* alineación de la imagen principal usando flex dentro de section1 */
+
+/* Estilos tarjetas de comida */
+.conteiner-food {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 10px;
+    gap: 20px;
+    /* para que quede alineado con header/nav */
+}
+.bugs {
+    margin: 20px;
+}
+.hover-bug {
+    transition: 0.3s ease;
+}
+
+/* sección derecha */
+.section2 {
+    flex: 1;
+
+}
+
+.section2 h2 {
+    margin-bottom: 10px;
+}
+
+/* tarjeta de recomendados */
+.section2-card {
+    border: 1px solid var(--bordes-tarjetas);
+    margin-bottom: 20px;
+}
+
+/* alineación de texto y boton de la tarjeta de recomendados */
+.a-btn {
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* configuración del botón de la tarjeta de recomendados */
+.carrito-compras {
+    background-color: var(--botones-acentos);
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 50%;
+    height: 35px;
+    width: 35px;
+    transition: 0.3s ease;
+}
+.carrito-compras:hover, .btn-suscribete:hover, .btn-iniciar-sesion:hover {
+  background-color:var(--verde-oliva-oscuro);   /* color de fondo al pasar el mouse */
+  color: var(--texto-blanco);             /* color de texto en hover */
+    cursor: pointer;
+} 
+
+/* Estilos del pie de página */
+footer {
+    background-color: var(--verde-oliva-suave);
+    /* color de fondo */
+    padding: 10px;
+    /* flexbox*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer {
+    margin: 10px auto;
+    /* centrar el contenedor */
+    border-bottom: 1px solid var(--verde-bosque-oscuro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    /* espacio entre los elementos */
+}
+
+footer h2 {
+    color: var(--blanco);
+    /* color de texto */
+    margin-bottom: 10px;
+}
+footer p {
+    margin: 20px;
+    font-size: 12px;
+}
+
+footer a {
+    text-decoration: none;
+    /* elimina el subrayado del texto */
+    color: var(--negro);
+    /* color de texto en negro*/
+}
+
+.form-busqueda input {
+    /* Espacio interior (todos los ejes) */
+    padding: 5px 10px;
+    width: 170px;
+    /* Largo de la caja de búsqueda */
+    border: 1px solid var(--gris-muy-claro);
+    /* borde de la caja de búsqueda */
+}
+
+.form-busqueda {
+    display: flex;
+    /* elimina el espacio entre los elementos */
+}
+
+
+
+.footer-links {
+    gap: 20px;
+    /* espacio entre los elementos */
+    /* flexbox*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.footer-text02 {
+    gap: 15px;
+    /* espacio entre los elementos */
+    /* flexbox*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* estilos de todos los botones*/
+.btn {
+    /* estilos generales para la clase btn*/
+    border: none;
+    /* elimina el borde de la clase btn */
+    font-size: 20px;
+    /* tamaño del texto */
+    padding: 10px 20px;
+    /* espacio entre el texto y el borde */
+}
+
+.btn-suscribete {
+    color: var(--blanco);
+    /* color de texto */
+    background-color: var(--botones-acentos);
+    /* color de fondo botón suscribete */
+    padding: 5px 13px;
+    /* espacio entre el texto y el borde */
+    font-size: 14px;
+    /* tamaño del texto */
+    border: 1px solid var(--negro);
+    /* borde s´ólido del botónsuscribete */
+    color: var(--texto-negro);
+}
+
