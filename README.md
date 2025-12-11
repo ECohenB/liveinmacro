@@ -1,5 +1,5 @@
-Título: TacoPalace
+Título: Live In Macro
 Emariana Cohen Bravo
 email: emariana.cohen@gmail.com
 
-Descripción: TacoPalace es una web que sirve para comprar y ver los platillos de comida mexicana.
+Descripción: Tienda virtual de ropa y regalos confeccionados con imágenes de macrofotografía chilena
